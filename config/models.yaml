@@ -1,0 +1,23 @@
+mini1:
+  source: tianbot_mini_ros2
+  xacro: robot.urdf.xacro
+  radius: 0.02236
+  separation: 0.1078
+  wheel_width: 0.01938
+  axle: y
+  tire_offset: 0
+  support_x: 0.073
+  body_x: 0.020
+  body_size: "0.14 0.086 0.076"
+mini2:
+  source: tianbot_mini2
+  xacro: mini2.urdf.xacro
+  radius: 0.02224
+  separation: 0.1365
+  wheel_width: 0.018
+  axle: z
+  tire_offset: -0.00675
+  support_x: 0.102
+  body_x: 0.035
+  body_size: "0.19 0.145 0.09"
+  reverse_right_axis: true

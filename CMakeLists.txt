@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(tianbot_mini_sim)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY config launch models worlds DESTINATION share/${PROJECT_NAME})
+install(FILES README.md LICENSE DESTINATION share/${PROJECT_NAME})
+ament_package()
